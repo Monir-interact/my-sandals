@@ -184,10 +184,10 @@
     .header-nav {
       display: none;
       align-items: center;
-      gap: 20px;
+      gap: 16px;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 1024px) {
       .header-nav {
         display: flex;
       }
@@ -1218,6 +1218,160 @@
       padding-top: 14px;
     }
 
+    /* ==========================================================================
+       SECTION 5: OWNER PROFILE SECTION
+       ========================================================================== */
+    .owner-section {
+      background-color: var(--bg-sand-warm);
+      border-top: 2px solid var(--border-subtle);
+      border-bottom: 2px solid var(--border-subtle);
+    }
+
+    .owner-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 860px) {
+      .owner-grid {
+        grid-template-columns: 300px 1fr;
+        gap: 40px;
+      }
+    }
+
+    .owner-photo-card {
+      margin: 0;
+      background-color: var(--bg-surface);
+      border: 2px solid var(--navy-900);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .owner-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-subtle);
+      background-color: var(--bg-sand-accent);
+    }
+
+    .owner-photo-caption {
+      text-align: center;
+      margin: 12px 0 2px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .owner-photo-role {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--teal-700);
+    }
+
+    .owner-card {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--navy-900);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .owner-name {
+      margin: 0 0 4px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.2;
+    }
+
+    .owner-role {
+      margin: 0 0 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--teal-700);
+    }
+
+    .owner-bio {
+      margin: 0 0 16px;
+      color: var(--navy-700);
+      font-size: 0.96rem;
+    }
+
+    .owner-quote {
+      margin: 0 0 18px;
+      padding: 14px 16px;
+      background-color: var(--bg-sand-accent);
+      border-left: 5px solid var(--coral-600);
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--navy-900);
+    }
+
+    .owner-facts {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 0 0 18px;
+      padding: 0;
+      list-style: none;
+    }
+
+    @media (min-width: 560px) {
+      .owner-facts {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .owner-facts li {
+      background-color: var(--bg-sand);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy-700);
+    }
+
+    .owner-facts span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy-600);
+      margin-bottom: 2px;
+    }
+
+    .owner-facts strong {
+      color: var(--navy-900);
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+
+    .owner-facts a {
+      color: var(--navy-900);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .owner-contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
     /* Footer */
     .site-footer {
       background-color: var(--navy-900);
@@ -1359,10 +1513,11 @@
       </a>
 
       <nav class="header-nav" aria-label="Primary Page Sections">
-        <a href="#hero">Holiday Promise</a>
-        <a href="#catalog">Sandal Catalog</a>
-        <a href="#checkout">Cart &amp; Instant Order</a>
-        <a href="#trust-faq">Trust &amp; FAQs</a>
+        <a href="#hero">Promise</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#checkout">Cart &amp; Order</a>
+        <a href="#owner">Our Owner</a>
+        <a href="#trust-faq">FAQs</a>
       </nav>
 
       <div class="header-actions">
@@ -1789,6 +1944,64 @@
               Your cart calculates savings automatically: <strong>2 to 4 pairs</strong> unlock <strong>FREE hotel/beach delivery</strong> (saving ৳60), and <strong>5 or more pairs</strong> unlock an instant <strong>10% Cox's Sandal Fest discount plus FREE delivery</strong>.
             </div>
           </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: OWNER PROFILE SECTION
+         NOTE: Placeholder (dummy) owner details + stock portrait.
+         Replace name, phone, email, license and photo before going live.
+         ====================================================================== -->
+    <section id="owner" class="section-block owner-section" aria-labelledby="owner-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Meet the Owner</span>
+          <h2 id="owner-heading" class="section-title">The Face Behind Cox's Beachwalk Sandals</h2>
+          <p class="section-desc">
+            A local Cox's Bazar family business built on honest fixed pricing, fast delivery, and sandals that survive the Bay of Bengal.
+          </p>
+        </div>
+
+        <div class="owner-grid">
+          <figure class="owner-photo-card">
+            <img
+              class="owner-photo"
+              src="assets/owner-portrait.jpg"
+              width="480"
+              height="480"
+              loading="lazy"
+              alt="Portrait of Md. Rafiqul Islam, founder and owner of Cox's Beachwalk Sandals"
+            />
+            <figcaption class="owner-photo-caption">
+              Md. Rafiqul Islam
+              <span class="owner-photo-role">Founder &amp; Owner</span>
+            </figcaption>
+          </figure>
+
+          <article class="owner-card" aria-label="Owner profile of Md. Rafiqul Islam">
+            <h3 class="owner-name">Md. Rafiqul Islam</h3>
+            <p class="owner-role">Founder &amp; Owner • Cox's Beachwalk Sandals</p>
+            <p class="owner-bio">
+              Born and raised beside Kolatoli Beach, Rafiqul has spent over a decade helping tourists enjoy Cox's Bazar's longest beach without worrying about footwear. What started as a small beachside sandal stall grew into a dedicated express delivery service covering every hotel zone from Kolatoli to Marine Drive.
+            </p>
+            <blockquote class="owner-quote">
+              “Every guest is our neighbour for the holidays — fair prices, real quality, and a rider at your hotel door in 45 minutes.”
+            </blockquote>
+            <ul class="owner-facts">
+              <li><span>Direct Hotline</span><strong><a href="tel:+8801711000000">+880 1711-000000</a></strong></li>
+              <li><span>Email</span><strong><a href="mailto:owner@coxsbeachwalk.example">owner@coxsbeachwalk.example</a></strong></li>
+              <li><span>Dispatch Hub</span><strong>Shop 14, Coral Plaza, Kolatoli Beach Road, Cox's Bazar 4700</strong></li>
+              <li><span>Open Hours</span><strong>7:00 AM – 11:30 PM (Daily)</strong></li>
+              <li><span>Experience</span><strong>12+ Years in Cox's Bazar Beachwear</strong></li>
+              <li><span>Trade License</span><strong>DEMO-TRAD-2026-0000</strong></li>
+            </ul>
+            <div class="owner-contact-row">
+              <a href="tel:+8801711000000" class="btn btn-primary btn-sm" aria-label="Call owner Md. Rafiqul Islam at +880 1711-000000">📞 Call Owner Direct</a>
+              <a href="https://wa.me/8801711000000" class="btn btn-teal btn-sm" target="_blank" rel="noopener noreferrer" aria-label="Message owner on WhatsApp">💬 WhatsApp</a>
+              <a href="mailto:owner@coxsbeachwalk.example" class="btn btn-secondary btn-sm" aria-label="Email the owner">✉️ Email Owner</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
