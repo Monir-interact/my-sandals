@@ -1,0 +1,2399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cox's Beachwalk Sandals | Cox's Sandal Fest — 45-Min Beach & Hotel Delivery</title>
+  <meta name="description" content="Official Cox's Bazar tourist beach sandal store. Zero haggling fixed BDT rates, saltwater-proof sandals, 45-minute delivery to Kolatoli, Sugandha, Laboni & Marine Drive hotels. Pay Cash on Delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       WCAG 2.2 AA/AAA DESIGN TOKENS & ACCESSIBLE PALETTE
+       - Primary Ink (Deep Ocean Navy): #0A2540 on #FFFDF9 / #FFFFFF -> 15.6:1 contrast
+       - Secondary Ink (Slate Navy): #243B53 on #FFFDF9 -> 11.2:1 contrast
+       - Primary CTA (Sunset Terracotta): #B8331A with #FFFFFF text -> 5.8:1 contrast (AA+)
+       - Primary CTA Hover: #962612 with #FFFFFF text -> 7.6:1 contrast (AAA)
+       - Ocean Teal Accent: #0D5C63 with #FFFFFF text -> 7.4:1 contrast (AAA)
+       - Golden Sand Surface: #F4E3C1 with #0A2540 text -> 12.1:1 contrast (AAA)
+       - High-Visibility Focus Ring: 3px solid #0A2540 + 2px offset #F59E0B
+       ========================================================================== */
+    :root {
+      --bg-sand: #FFFDF9;
+      --bg-surface: #FFFFFF;
+      --bg-sand-warm: #F8EFE0;
+      --bg-sand-accent: #F4E3C1;
+      --navy-900: #0A2540;
+      --navy-800: #102A43;
+      --navy-700: #243B53;
+      --navy-600: #334E68;
+      --coral-600: #B8331A;
+      --coral-700: #962612;
+      --teal-700: #0D5C63;
+      --teal-800: #084146;
+      --teal-100: #E3F4F4;
+      --border-strong: #829AB1;
+      --border-subtle: #D9E2EC;
+      --success-bg: #E6F6EC;
+      --success-ink: #0B4F28;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-pill: 9999px;
+      --shadow-sm: 0 2px 8px rgba(10, 37, 64, 0.06);
+      --shadow-md: 0 8px 24px rgba(10, 37, 64, 0.10);
+      --shadow-lg: 0 14px 36px rgba(10, 37, 64, 0.14);
+      --container-max: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--navy-900);
+      background-color: var(--bg-sand);
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding-bottom: 76px; /* Space for mobile sticky bar */
+      overflow-x: hidden;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    /* High-visibility WCAG 2.2 Focus Styles */
+    :focus-visible {
+      outline: 3px solid var(--navy-900);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 6px #FBBF24;
+    }
+
+    /* Skip Link for Keyboard / Screen Reader Accessibility */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      background: var(--navy-900);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      z-index: 1000;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* ==========================================================================
+       TOP FESTIVE STICKY HEADER
+       ========================================================================== */
+    .top-fest-strip {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      letter-spacing: 0.01em;
+    }
+
+    .top-fest-strip span.badge-gold {
+      background-color: var(--bg-sand-accent);
+      color: var(--navy-900);
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      font-weight: 800;
+      margin-right: 6px;
+      display: inline-block;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background-color: rgba(255, 253, 249, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy-900);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--coral-600);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1.15;
+      color: var(--navy-900);
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--teal-700);
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    .header-nav a {
+      text-decoration: none;
+      color: var(--navy-800);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 6px 8px;
+      border-radius: var(--radius-sm);
+    }
+
+    .header-nav a:hover {
+      background-color: var(--bg-sand-warm);
+      color: var(--navy-900);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Buttons (Minimum 44x44px touch targets) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+      line-height: 1.2;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--coral-600);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(184, 51, 26, 0.28);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--coral-700);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--navy-900);
+      border-color: var(--navy-900);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-sand-accent);
+    }
+
+    .btn-teal {
+      background-color: var(--teal-700);
+      color: #FFFFFF;
+    }
+
+    .btn-teal:hover {
+      background-color: var(--teal-800);
+    }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 0.875rem;
+    }
+
+    .bag-pill {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      border: 2px solid var(--navy-900);
+    }
+
+    .bag-pill:hover {
+      background-color: var(--navy-700);
+    }
+
+    .bag-count {
+      background-color: var(--bg-sand-accent);
+      color: var(--navy-900);
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+    }
+
+    /* ==========================================================================
+       SECTION 1: HERO SECTION (FESTIVE COASTAL BANNER + ANTI-FRICTION PROMISE)
+       ========================================================================== */
+    .hero-section {
+      background: linear-gradient(165deg, #FFFDF9 0%, #F8EFE0 55%, #E3F4F4 100%);
+      border-bottom: 2px solid var(--border-subtle);
+      padding: 36px 0 44px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 40px;
+        padding: 18px 0;
+      }
+    }
+
+    .fest-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--bg-sand-accent);
+      color: var(--navy-900);
+      border: 1.5px solid var(--navy-900);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-size: clamp(1.95rem, 4.4vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.13;
+      color: var(--navy-900);
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title .highlight {
+      color: var(--coral-600);
+      text-decoration: underline;
+      text-decoration-color: #F4E3C1;
+      text-decoration-thickness: 6px;
+      text-underline-offset: 4px;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--navy-700);
+      margin: 0 0 22px;
+      max-width: 60ch;
+      font-weight: 500;
+    }
+
+    /* Top 2 Friction-Removal Pills */
+    .friction-eliminators {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    @media (min-width: 600px) {
+      .friction-eliminators {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .friction-card {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--navy-900);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .friction-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background-color: var(--teal-100);
+      color: var(--teal-800);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .friction-card h2 {
+      font-size: 0.95rem;
+      font-weight: 800;
+      margin: 0 0 2px;
+      color: var(--navy-900);
+    }
+
+    .friction-card p {
+      font-size: 0.85rem;
+      margin: 0;
+      color: var(--navy-700);
+    }
+
+    /* Hero Direct Call + Catalog CTAs */
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-call-hero {
+      font-size: 1.05rem;
+      padding: 14px 24px;
+      min-height: 54px;
+    }
+
+    .hero-phone-note {
+      width: 100%;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy-700);
+      margin-top: 2px;
+    }
+
+    /* Hero Festive Visual Card */
+    .hero-showcase {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      border: 2px solid var(--navy-900);
+      position: relative;
+    }
+
+    .showcase-badge {
+      display: inline-block;
+      background-color: var(--bg-sand-accent);
+      color: var(--navy-900);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 12px;
+    }
+
+    .showcase-art {
+      background: linear-gradient(135deg, #102A43 0%, #0D5C63 100%);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      text-align: center;
+    }
+
+    .showcase-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      text-align: center;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.09);
+      border-radius: var(--radius-sm);
+      padding: 10px 6px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.05rem;
+      color: #F4E3C1;
+    }
+
+    .stat-box span {
+      font-size: 0.76rem;
+      color: #E2E8F0;
+    }
+
+    /* ==========================================================================
+       SECTION 2: CORE VALUE / CATALOG SECTION
+       ========================================================================== */
+    .section-block {
+      padding: 48px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 30px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal-800);
+      background-color: var(--teal-100);
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      color: var(--navy-900);
+      margin: 0 0 10px;
+      line-height: 1.2;
+    }
+
+    .section-desc {
+      color: var(--navy-700);
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    /* Core Value Strip */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 580px) {
+      .value-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .value-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .value-item {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .value-item h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin: 8px 0 4px;
+      color: var(--navy-900);
+    }
+
+    .value-item p {
+      font-size: 0.88rem;
+      color: var(--navy-700);
+      margin: 0;
+    }
+
+    /* Discount Tier Banner */
+    .tier-banner {
+      background-color: var(--bg-sand-accent);
+      border: 2px solid var(--navy-900);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .tier-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tier-chip {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--navy-900);
+      border-radius: var(--radius-pill);
+      padding: 6px 14px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    /* Category Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-tab {
+      background-color: var(--bg-surface);
+      color: var(--navy-900);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      padding: 10px 20px;
+      min-height: 44px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    .filter-tab:hover {
+      background-color: var(--bg-sand-warm);
+      border-color: var(--navy-900);
+    }
+
+    .filter-tab[aria-pressed="true"] {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      border-color: var(--navy-900);
+    }
+
+    /* Product Catalog Grid */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 22px;
+    }
+
+    @media (min-width: 640px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 980px) {
+      .catalog-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .product-card {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+      border-color: var(--navy-900);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .product-visual {
+      position: relative;
+      background: linear-gradient(145deg, #F8EFE0 0%, #E3F4F4 100%);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 185px;
+      border-bottom: 1.5px solid var(--border-subtle);
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .product-category-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background-color: var(--bg-surface);
+      color: var(--navy-900);
+      border: 1.5px solid var(--navy-900);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .product-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--navy-900);
+    }
+
+    .product-subtitle {
+      font-size: 0.88rem;
+      color: var(--navy-700);
+      margin: 0 0 14px;
+    }
+
+    /* Verified Specs Table */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background-color: var(--bg-sand);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      margin-bottom: 16px;
+      font-size: 0.8rem;
+    }
+
+    .spec-item span {
+      display: block;
+      color: var(--navy-600);
+      font-weight: 600;
+    }
+
+    .spec-item strong {
+      color: var(--navy-900);
+      font-weight: 700;
+    }
+
+    /* Size Selector */
+    .size-row {
+      margin-bottom: 16px;
+    }
+
+    .size-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 6px;
+    }
+
+    .size-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .size-btn {
+      min-width: 40px;
+      min-height: 38px;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-strong);
+      background-color: var(--bg-surface);
+      color: var(--navy-900);
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .size-btn:hover {
+      border-color: var(--navy-900);
+      background-color: var(--bg-sand-warm);
+    }
+
+    .size-btn[aria-checked="true"] {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      border-color: var(--navy-900);
+    }
+
+    /* Price & Card Actions */
+    .product-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1.5px solid var(--border-subtle);
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .price-current {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .price-compare {
+      font-size: 0.88rem;
+      color: var(--navy-600);
+      text-decoration: line-through;
+      margin-left: 6px;
+    }
+
+    .price-fixed-tag {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--success-ink);
+      background-color: var(--success-bg);
+      padding: 3px 8px;
+      border-radius: var(--radius-pill);
+    }
+
+    .card-btn-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       SECTION 3: INTERACTIVE ACTION / CART & INSTANT CHECKOUT SECTION
+       ========================================================================== */
+    .checkout-section {
+      background-color: var(--bg-sand-warm);
+      border-top: 2px solid var(--border-subtle);
+      border-bottom: 2px solid var(--border-subtle);
+    }
+
+    .checkout-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .checkout-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 30px;
+      }
+    }
+
+    .panel-card {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--navy-900);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .panel-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .panel-sub {
+      font-size: 0.9rem;
+      color: var(--navy-700);
+      margin: 0 0 18px;
+    }
+
+    /* Discount Progress Bar */
+    .tier-progress-box {
+      background-color: var(--teal-100);
+      border: 1.5px solid var(--teal-700);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .cart-empty-state {
+      text-align: center;
+      padding: 28px 16px;
+      background-color: var(--bg-sand);
+      border: 2px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+    }
+
+    .cart-items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .cart-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      background-color: var(--bg-sand);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+    }
+
+    .cart-item-info {
+      flex: 1 1 200px;
+    }
+
+    .cart-item-info h4 {
+      margin: 0 0 3px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .cart-item-meta {
+      font-size: 0.84rem;
+      color: var(--navy-700);
+      font-weight: 600;
+    }
+
+    .qty-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--navy-900);
+      border-radius: var(--radius-pill);
+      padding: 3px 6px;
+    }
+
+    .qty-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background-color: var(--bg-sand-warm);
+      color: var(--navy-900);
+      font-weight: 800;
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .qty-btn:hover {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+    }
+
+    .qty-val {
+      min-width: 24px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .cart-totals {
+      border-top: 2px solid var(--border-subtle);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.95rem;
+    }
+
+    .total-line {
+      display: flex;
+      justify-content: space-between;
+      color: var(--navy-700);
+      font-weight: 600;
+    }
+
+    .total-line.discount {
+      color: var(--success-ink);
+      font-weight: 700;
+    }
+
+    .total-line.grand {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      border-top: 1.5px solid var(--navy-900);
+      padding-top: 10px;
+      margin-top: 4px;
+    }
+
+    /* Zero-Friction 3-Field Form */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--navy-900);
+      margin-bottom: 6px;
+    }
+
+    .form-input, .form-select {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--border-strong);
+      background-color: var(--bg-surface);
+      color: var(--navy-900);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .form-input:hover, .form-select:hover {
+      border-color: var(--navy-900);
+    }
+
+    .payment-fieldset {
+      border: 2px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin: 0 0 18px;
+      background-color: var(--bg-sand);
+    }
+
+    .payment-fieldset legend {
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 0 6px;
+      color: var(--navy-900);
+    }
+
+    .radio-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 6px;
+      cursor: pointer;
+    }
+
+    .radio-option input[type="radio"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--navy-900);
+      flex-shrink: 0;
+    }
+
+    .radio-text strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--navy-900);
+    }
+
+    .radio-text span {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--navy-700);
+    }
+
+    .form-error {
+      background-color: #FDE8E8;
+      color: #8A1C1C;
+      border: 1.5px solid #8A1C1C;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    .form-error.visible {
+      display: block;
+    }
+
+    .order-confirmation {
+      background-color: var(--success-bg);
+      border: 2px solid var(--success-ink);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      color: var(--navy-900);
+      display: none;
+    }
+
+    .order-confirmation.visible {
+      display: block;
+    }
+
+    .phone-fallback-box {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1.5px dashed var(--border-strong);
+      text-align: center;
+    }
+
+    /* ==========================================================================
+       SECTION 4: TRUST & FAQS SECTION + FOOTER
+       ========================================================================== */
+    .trust-badges-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 768px) {
+      .trust-badges-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .trust-card {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--navy-900);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .trust-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--bg-sand-accent);
+      color: var(--navy-900);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .trust-card h3 {
+      margin: 0 0 4px;
+      font-size: 1.02rem;
+      font-weight: 800;
+    }
+
+    .trust-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--navy-700);
+    }
+
+    /* Accessible Details/Summary Accordion */
+    .faq-list {
+      max-width: 840px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details.faq-item {
+      background-color: var(--bg-surface);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    details.faq-item[open] {
+      border-color: var(--navy-900);
+      box-shadow: var(--shadow-sm);
+    }
+
+    details.faq-item summary {
+      list-style: none;
+      padding: 18px 20px;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--navy-900);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 54px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.4rem;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--coral-600);
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+    }
+
+    details.faq-item summary:hover {
+      background-color: var(--bg-sand-warm);
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      color: var(--navy-700);
+      font-size: 0.95rem;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 14px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      padding: 40px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+
+    .footer-heading {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #F4E3C1;
+      margin: 0 0 10px;
+    }
+
+    .footer-text {
+      color: #E2E8F0;
+      font-size: 0.9rem;
+      margin: 0 0 8px;
+    }
+
+    .footer-phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--coral-600);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      margin-top: 6px;
+    }
+
+    .footer-phone-link:hover {
+      background-color: var(--coral-700);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: 18px;
+      font-size: 0.84rem;
+      color: #CBD5E1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* Mobile Sticky Bottom Quick Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background-color: var(--navy-900);
+      border-top: 2px solid #F4E3C1;
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    /* Live region announcement toast */
+    .live-toast {
+      position: fixed;
+      bottom: 82px;
+      right: 16px;
+      z-index: 110;
+      background-color: var(--navy-900);
+      color: #FFFFFF;
+      border: 2px solid #F4E3C1;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    @media (min-width: 768px) {
+      .live-toast {
+        bottom: 24px;
+      }
+    }
+
+    .live-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Festive Announcement Strip -->
+  <div class="top-fest-strip" role="region" aria-label="Cox's Sandal Fest Special Offer">
+    <span class="badge-gold">COX'S SANDAL FEST</span>
+    45-Min Express Delivery to Kolatoli, Sugandha, Laboni &amp; Marine Drive Hotels • Pay Cash on Delivery!
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Cox's Beachwalk Sandals Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0" />
+            <path d="M7 13c1.5-4.5 5.5-7 9-5.5 2.5 1 3 4.5 1.5 7.5" />
+            <circle cx="15" cy="5" r="2" />
+          </svg>
+        </span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">Cox's Beachwalk</span>
+          <span class="brand-sub">Official Tourist Sandal Store</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Page Sections">
+        <a href="#hero">Holiday Promise</a>
+        <a href="#catalog">Sandal Catalog</a>
+        <a href="#checkout">Cart &amp; Instant Order</a>
+        <a href="#trust-faq">Trust &amp; FAQs</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+8801711000000" class="btn btn-primary btn-sm" aria-label="Call Cox's Beachwalk Hotline +880 1711-000000">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>+880 1711-000000</span>
+        </a>
+        <a href="#checkout" class="btn bag-pill btn-sm" aria-label="Jump to Bag and Checkout">
+          <span>Bag</span>
+          <span class="bag-count" id="header-bag-count">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         SECTION 1: HERO SECTION
+         ====================================================================== -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <div class="fest-tag">
+            <span aria-hidden="true">🌴</span>
+            <span>Cox's Sandal Fest • Bay of Bengal Holiday Edition</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Step Onto the Longest Beach in <span class="highlight">Saltwater-Proof</span> Comfort.
+          </h1>
+
+          <p class="hero-lead">
+            Forgot your beach footwear or broke a strap on the shore? We deliver ultra-grip, quick-dry sandals straight to your Cox's Bazar hotel lobby or beach point in <strong>45 minutes</strong>.
+          </p>
+
+          <!-- Top 2 Tourist Friction Eliminators -->
+          <div class="friction-eliminators" role="list" aria-label="Zero-Friction Tourist Guarantees">
+            <article class="friction-card" role="listitem">
+              <div class="friction-icon" aria-hidden="true">⚡</div>
+              <div>
+                <h2>Zero Login • 45-Min Delivery</h2>
+                <p>No app or signup needed. Instant drop-off at Kolatoli, Sugandha, Laboni &amp; Marine Drive.</p>
+              </div>
+            </article>
+
+            <article class="friction-card" role="listitem">
+              <div class="friction-icon" aria-hidden="true">৳</div>
+              <div>
+                <h2>Fixed BDT Tourist Pricing</h2>
+                <p>Zero street haggling. Genuine saltwater-tested EVA &amp; rubber with doorstep size swap.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Primary Direct Phone CTA + Secondary Catalog CTA -->
+          <div class="hero-cta-group">
+            <a href="tel:+8801711000000" class="btn btn-primary btn-call-hero" aria-label="Call Now at +880 1711-000000 for Instant Beach Delivery">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>Call Now: +880 1711-000000</span>
+            </a>
+
+            <a href="#catalog" class="btn btn-secondary btn-call-hero">
+              <span>Browse Festival Sandals</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <p class="hero-phone-note">
+              Direct Rider Dispatch Desk (7:00 AM – 11:30 PM Daily) • Free Delivery on 2+ Pairs
+            </p>
+          </div>
+        </div>
+
+        <!-- Festive Coastal Hero Visual Card -->
+        <aside class="hero-showcase" aria-label="Cox's Beachwalk Express Rider Summary">
+          <span class="showcase-badge">★ #1 Tourist Rated in Cox's Bazar</span>
+          <div class="showcase-art">
+            <!-- Custom Crisp Coastal Sunset & Sandal Illustration -->
+            <svg width="100%" height="165" viewBox="0 0 340 165" role="img" aria-label="Illustration of Cox's Bazar sunset waves and waterproof beach sandal">
+              <defs>
+                <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FBBF24" />
+                  <stop offset="100%" stop-color="#F97316" />
+                </linearGradient>
+                <linearGradient id="sandalGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FFFDF9" />
+                  <stop offset="100%" stop-color="#F4E3C1" />
+                </linearGradient>
+              </defs>
+              <!-- Sunset Circle -->
+              <circle cx="255" cy="54" r="34" fill="url(#sunGrad)" opacity="0.95" />
+              <!-- Ocean Waves -->
+              <path d="M0 112 Q 42 98, 85 112 T 170 112 T 255 112 T 340 112 L 340 165 L 0 165 Z" fill="#0E7490" opacity="0.7" />
+              <path d="M0 130 Q 42 118, 85 130 T 170 130 T 255 130 T 340 130 L 340 165 L 0 165 Z" fill="#F4E3C1" opacity="0.9" />
+              <!-- Hero Sandal Pair Vector -->
+              <g transform="translate(42, 26) rotate(-10)">
+                <rect x="0" y="18" width="138" height="46" rx="23" fill="url(#sandalGrad)" stroke="#0A2540" stroke-width="3.5" />
+                <path d="M35 18 C 52 2, 86 2, 102 18" fill="none" stroke="#B8331A" stroke-width="9" stroke-linecap="round" />
+                <path d="M62 18 C 76 4, 104 4, 118 18" fill="none" stroke="#0D5C63" stroke-width="8" stroke-linecap="round" />
+                <line x1="22" y1="54" x2="116" y2="54" stroke="#B8331A" stroke-width="3" stroke-dasharray="6 4" />
+              </g>
+              <!-- Floating Badge -->
+              <rect x="186" y="102" width="142" height="36" rx="18" fill="#0A2540" stroke="#F4E3C1" stroke-width="2" />
+              <text x="257" y="124" fill="#FFFDF9" font-family="Inter, sans-serif" font-size="12" font-weight="800" text-anchor="middle">
+                COD • Check Fit First
+              </text>
+            </svg>
+          </div>
+
+          <div class="showcase-stats">
+            <div class="stat-box">
+              <strong>45 Mins</strong>
+              <span>Avg. Hotel Drop</span>
+            </div>
+            <div class="stat-box">
+              <strong>৳450–৳890</strong>
+              <span>Fixed Fest Price</span>
+            </div>
+            <div class="stat-box">
+              <strong>100%</strong>
+              <span>Saltwater Proof</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: CORE VALUE / CATALOG SECTION
+         ====================================================================== -->
+    <section id="catalog" class="section-block" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified Tourist Specifications</span>
+          <h2 id="catalog-heading" class="section-title">Cox's Sandal Fest Collection</h2>
+          <p class="section-desc">
+            Engineered for wet sand, coral shells, and Marine Drive walks. Pick your EU size and add to bag — or tap call to order by phone.
+          </p>
+        </div>
+
+        <!-- Core Value 4-Pillar Bar -->
+        <div class="value-grid" role="list" aria-label="Core Tourist Benefits">
+          <div class="value-item" role="listitem">
+            <span aria-hidden="true">🌊</span>
+            <h3>100% Saltwater &amp; Sand-Proof</h3>
+            <p>Closed-cell EVA &amp; natural rubber never soak water, rot, or trap heavy beach sand.</p>
+          </div>
+          <div class="value-item" role="listitem">
+            <span aria-hidden="true">🛵</span>
+            <h3>45-Min Hotel &amp; Beach Drop</h3>
+            <p>Direct delivery to any hotel room, resort gate, or beach entry point in Cox's Bazar.</p>
+          </div>
+          <div class="value-item" role="listitem">
+            <span aria-hidden="true">🏷️</span>
+            <h3>Zero-Haggling Fixed BDT</h3>
+            <p>Official festival tags on every pair. Same fair price for domestic &amp; international guests.</p>
+          </div>
+          <div class="value-item" role="listitem">
+            <span aria-hidden="true">🔄</span>
+            <h3>Doorstep Size Swap</h3>
+            <p>Not sure of size? Our rider brings an extra size on request so you get a 100% fit.</p>
+          </div>
+        </div>
+
+        <!-- Festive Pricing & Discount Tiers Strip -->
+        <div class="tier-banner" role="region" aria-label="Festival Bundle Discount Tiers">
+          <div>
+            <strong>🎉 Cox's Sandal Fest Group &amp; Family Savings:</strong>
+          </div>
+          <div class="tier-list">
+            <span class="tier-chip">1 Pair: Standard + ৳60 Delivery</span>
+            <span class="tier-chip">2–4 Pairs: FREE Hotel Delivery</span>
+            <span class="tier-chip">5+ Pairs: 10% OFF + FREE Delivery</span>
+          </div>
+        </div>
+
+        <!-- Category Filter Controls -->
+        <div class="filter-bar" role="group" aria-label="Filter Sandals by Category">
+          <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">All Sandals (6)</button>
+          <button type="button" class="filter-tab" data-filter="men" aria-pressed="false">Men's Wave-Grip</button>
+          <button type="button" class="filter-tab" data-filter="women" aria-pressed="false">Women's Sunset</button>
+          <button type="button" class="filter-tab" data-filter="kids" aria-pressed="false">Kids' &amp; Family</button>
+        </div>
+
+        <!-- Product Catalog Grid (Populated cleanly via JS with verified SVG visuals) -->
+        <div class="catalog-grid" id="product-catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: INTERACTIVE ACTION / CART & INSTANT CHECKOUT SECTION
+         ====================================================================== -->
+    <section id="checkout" class="section-block checkout-section" aria-labelledby="checkout-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">No Account Required • Pay on Delivery</span>
+          <h2 id="checkout-heading" class="section-title">Your Beach Bag &amp; Instant Order</h2>
+          <p class="section-desc">
+            Adjust pairs to unlock automatic free delivery or 10% family group savings, then confirm with 3 simple details.
+          </p>
+        </div>
+
+        <div class="checkout-layout">
+          <!-- Interactive Bag & Real-Time Discount Calculator -->
+          <div class="panel-card" aria-labelledby="bag-panel-title">
+            <h3 id="bag-panel-title" class="panel-title">
+              <span>Selected Sandals</span>
+              <span id="cart-pair-badge" class="tier-chip">0 Pairs</span>
+            </h3>
+            <p class="panel-sub">All pairs include doorstep size check before you pay.</p>
+
+            <!-- Live Discount Tier Status -->
+            <div class="tier-progress-box" id="tier-status-banner" role="status" aria-live="polite">
+              Add 2 pairs to unlock FREE Beach/Hotel Delivery (Save ৳60)!
+            </div>
+
+            <!-- Cart Items Container -->
+            <div id="cart-items-container"></div>
+
+            <!-- Totals Breakdown -->
+            <div class="cart-totals" id="cart-totals-box">
+              <div class="total-line">
+                <span>Subtotal (<span id="summary-pair-count">0</span> pairs)</span>
+                <span id="summary-subtotal">৳0</span>
+              </div>
+              <div class="total-line discount" id="discount-row" style="display: none;">
+                <span>Fest Group Discount (10% for 5+ pairs)</span>
+                <span id="summary-discount">-৳0</span>
+              </div>
+              <div class="total-line">
+                <span>Cox's Bazar Express Delivery</span>
+                <span id="summary-delivery">৳60</span>
+              </div>
+              <div class="total-line grand">
+                <span>Total Payable on Delivery</span>
+                <span id="summary-grand-total">৳0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zero-Friction 3-Field Instant Order Form -->
+          <div class="panel-card" aria-labelledby="order-form-title">
+            <h3 id="order-form-title" class="panel-title">Express Hotel / Beach Drop</h3>
+            <p class="panel-sub">Takes 20 seconds. No password, email, or advance payment needed.</p>
+
+            <div id="form-error-box" class="form-error" role="alert"></div>
+
+            <form id="instant-order-form" novalidate>
+              <div class="form-group">
+                <label for="customer-name" class="form-label">1. Your Name *</label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  class="form-input"
+                  placeholder="e.g., Tanvir Ahmed / Sarah"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="customer-phone" class="form-label">2. Mobile Number (BD or Roaming) *</label>
+                <input
+                  type="tel"
+                  id="customer-phone"
+                  name="customerPhone"
+                  class="form-input"
+                  placeholder="e.g., 01712-345678"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="delivery-location" class="form-label">3. Cox's Bazar Hotel / Beach Point *</label>
+                <input
+                  type="text"
+                  id="delivery-location"
+                  name="deliveryLocation"
+                  class="form-input"
+                  list="coxs-landmarks"
+                  placeholder="e.g., Hotel Sea Palace, Kolatoli or Sugandha Point"
+                  required
+                />
+                <datalist id="coxs-landmarks">
+                  <option value="Kolatoli Beach Road Hotel Zone"></option>
+                  <option value="Sugandha Beach Point"></option>
+                  <option value="Laboni Beach Point"></option>
+                  <option value="Marine Drive Resort (Himchari / Inani)"></option>
+                  <option value="Sayeman Beach Resort, Marine Drive"></option>
+                  <option value="Long Beach Hotel, Kolatoli"></option>
+                  <option value="Ocean Paradise Hotel & Resort"></option>
+                </datalist>
+              </div>
+
+              <fieldset class="payment-fieldset">
+                <legend>Payment Rule (Pay After Checking Fit)</legend>
+
+                <label class="radio-option">
+                  <input type="radio" name="paymentMethod" value="Cash on Delivery (COD)" checked />
+                  <span class="radio-text">
+                    <strong>Cash on Delivery (COD — Recommended)</strong>
+                    <span>Try your sandals at your hotel gate/lobby first, then pay cash in BDT.</span>
+                  </span>
+                </label>
+
+                <label class="radio-option">
+                  <input type="radio" name="paymentMethod" value="bKash / Nagad on Delivery" />
+                  <span class="radio-text">
+                    <strong>bKash / Nagad on Delivery</strong>
+                    <span>Scan rider's official merchant QR only after inspecting your sandals.</span>
+                  </span>
+                </label>
+              </fieldset>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; min-height: 52px; font-size: 1.02rem;">
+                Confirm Instant Beach Order
+              </button>
+            </form>
+
+            <!-- Order Confirmation State (Zero broken states, includes reset) -->
+            <div id="order-confirmation-box" class="order-confirmation" role="status" aria-live="polite">
+              <h4 style="margin: 0 0 8px; font-size: 1.15rem; color: var(--success-ink);">
+                ✅ Order Dispatched to Cox's Rider Hub!
+              </h4>
+              <p id="confirmation-details" style="margin: 0 0 14px; font-size: 0.92rem;"></p>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="tel:+8801711000000" class="btn btn-teal btn-sm">Call Rider Desk: +880 1711-000000</a>
+                <button type="button" id="new-order-btn" class="btn btn-secondary btn-sm">Place Another Order</button>
+              </div>
+            </div>
+
+            <!-- Direct Phone Fallback -->
+            <div class="phone-fallback-box">
+              <p style="margin: 0 0 8px; font-size: 0.86rem; font-weight: 600; color: var(--navy-700);">
+                Prefer ordering by voice in Bangla or English?
+              </p>
+              <a href="tel:+8801711000000" class="btn btn-secondary btn-sm" style="width: 100%;">
+                📞 Call Direct: +880 1711-000000
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: TRUST & FAQS SECTION
+         ====================================================================== -->
+    <section id="trust-faq" class="section-block" aria-labelledby="trust-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">100% Tourist Protection</span>
+          <h2 id="trust-heading" class="section-title">Why 14,000+ Cox's Bazar Visitors Trust Us</h2>
+          <p class="section-desc">
+            Transparent local service designed so you spend your holiday enjoying the waves—not worrying about footwear.
+          </p>
+        </div>
+
+        <!-- 3 Trust Guarantee Cards -->
+        <div class="trust-badges-grid">
+          <article class="trust-card">
+            <div class="trust-icon" aria-hidden="true">🛡️</div>
+            <div>
+              <h3>Verified Local Cox's Merchant</h3>
+              <p>Registered beachwear store at Kolatoli Beach Road with real dispatch riders across every hotel zone.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon" aria-hidden="true">👟</div>
+            <div>
+              <h3>Doorstep Size Exchange</h3>
+              <p>If your sandal feels tight or loose on delivery, swap sizes on the spot for free before paying.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <div class="trust-icon" aria-hidden="true">🌊</div>
+            <div>
+              <h3>Saltwater &amp; Coral Tested</h3>
+              <p>High-density anti-skid soles tested on wet Marine Drive tiles, slippery rocks, and soft beach sand.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Accessible Interactive FAQ Accordion -->
+        <div class="faq-list" role="region" aria-label="Frequently Asked Questions">
+          <details class="faq-item" open>
+            <summary>Which hotels and beach points do you deliver to in 45 minutes?</summary>
+            <div class="faq-answer">
+              We deliver within <strong>35–45 minutes</strong> to all hotels, cottages, and beach entry points across <strong>Kolatoli, Sugandha, Laboni, Motel Zone, and Kalatoli Marine Drive</strong>. For Himchari and Inani resorts, express delivery takes 55–70 minutes.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do Cash on Delivery (COD) and bKash/Nagad rules work?</summary>
+            <div class="faq-answer">
+              We never ask tourists for advance payment. Choose <strong>Cash on Delivery (COD)</strong> or <strong>bKash/Nagad on Delivery</strong>. Inspect your sandals and check the fit at your hotel lobby or beach gate first, and pay only when you are 100% happy.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What if the sandal size doesn't fit when the rider arrives?</summary>
+            <div class="faq-answer">
+              Every order is covered by our <strong>Doorstep Size Swap Guarantee</strong>. Our rider carries neighboring sizes for popular models, or will exchange your pair within 30 minutes at zero extra delivery fee.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are these sandals genuinely safe for saltwater and wet beach sand?</summary>
+            <div class="faq-answer">
+              Yes. Unlike glued street flip-flops that snap when wet, our sandals use single-mold closed-cell EVA, waterproof microfiber straps, and deep-tread rubber outsoles that rinse clean in seconds and dry in under 5 minutes.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do family and group tour discounts apply?</summary>
+            <div class="faq-answer">
+              Your cart calculates savings automatically: <strong>2 to 4 pairs</strong> unlock <strong>FREE hotel/beach delivery</strong> (saving ৳60), and <strong>5 or more pairs</strong> unlock an instant <strong>10% Cox's Sandal Fest discount plus FREE delivery</strong>.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">Cox's Beachwalk Sandals</h2>
+          <p class="footer-text">
+            Cox's Bazar's dedicated tourist beach footwear service. Fixed BDT pricing, saltwater-tested durability, and 45-minute hotel delivery.
+          </p>
+          <a href="tel:+8801711000000" class="footer-phone-link" aria-label="Call Direct Hotline +880 1711-000000">
+            📞 Hotline: +880 1711-000000
+          </a>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Cox's Bazar Dispatch Hub</h3>
+          <p class="footer-text">Shop 14, Coral Plaza, Kolatoli Beach Road</p>
+          <p class="footer-text">Cox's Bazar 4700, Bangladesh</p>
+          <p class="footer-text"><strong>Hours:</strong> 7:00 AM – 11:30 PM (Open Daily)</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Tourist Payment &amp; Delivery</h3>
+          <p class="footer-text">✓ 100% Cash on Delivery (BDT)</p>
+          <p class="footer-text">✓ bKash &amp; Nagad Merchant QR on Arrival</p>
+          <p class="footer-text">✓ Free Delivery on 2+ Pairs</p>
+          <p class="footer-text">✓ 10% Off on 5+ Pairs</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Cox's Beachwalk Sandals • Cox's Sandal Fest</span>
+        <span>WCAG 2.2 Accessible Tourist Storefront</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Action Bar (Always accessible on phones) -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick Mobile Order Actions">
+    <a href="tel:+8801711000000" class="btn btn-primary btn-sm" aria-label="Call +880 1711-000000">
+      📞 Call +880 1711-000000
+    </a>
+    <a href="#checkout" class="btn bag-pill btn-sm" style="border-color: #F4E3C1;">
+      <span>Checkout Bag</span>
+      <span class="bag-count" id="mobile-bag-count">2</span>
+    </a>
+  </div>
+
+  <!-- Accessible Live Notification Toast -->
+  <div id="live-toast" class="live-toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ========================================================================
+         1. VERIFIED COX'S BAZAR SANDAL CATALOG DATA
+         ======================================================================== */
+      const PRODUCTS = [
+        {
+          id: 'kolatoli-wave-runner',
+          name: 'Kolatoli Wave-Grip Sandal',
+          subtitle: 'Dual-strap contoured EVA built for wet sand & Marine Drive walks.',
+          category: 'men',
+          categoryLabel: "Men's",
+          badge: 'Best Seller',
+          price: 650,
+          comparePrice: 820,
+          specs: {
+            material: 'Closed-Cell Marine EVA',
+            grip: 'Deep Coral-Tread Rubber',
+            water: '100% Saltwater Proof',
+            weight: '190g Ultra-Light'
+          },
+          sizes: ['40', '41', '42', '43', '44'],
+          defaultSize: '42',
+          colors: { primary: '#0A2540', strap: '#B8331A', accent: '#F4E3C1' }
+        },
+        {
+          id: 'sugandha-sunset-slide',
+          name: 'Sugandha Sunset Cloud Slide',
+          subtitle: 'Cushioned arch support that rinses sand-free in 3 seconds.',
+          category: 'women',
+          categoryLabel: "Women's",
+          badge: 'Tourist Favorite',
+          price: 590,
+          comparePrice: 750,
+          specs: {
+            material: 'Soft-Bounce Cushion EVA',
+            grip: 'Anti-Skid Wave Sole',
+            water: 'Quick-Dry 3 Mins',
+            weight: '165g Featherlight'
+          },
+          sizes: ['36', '37', '38', '39', '40'],
+          defaultSize: '38',
+          colors: { primary: '#B8331A', strap: '#F4E3C1', accent: '#0A2540' }
+        },
+        {
+          id: 'inani-coral-guard',
+          name: 'Inani Coral-Guard Trek Sandal',
+          subtitle: 'Adjustable hook-and-loop heel strap for rocky beaches & boat rides.',
+          category: 'men',
+          categoryLabel: "Men's",
+          badge: 'Boat & Rock Ready',
+          price: 890,
+          comparePrice: 1100,
+          specs: {
+            material: 'Hydro-Webbing + Phylon',
+            grip: 'High-Traction Lug Sole',
+            water: 'Salt & Mud Resistant',
+            weight: '230g Secure Fit'
+          },
+          sizes: ['40', '41', '42', '43', '44'],
+          defaultSize: '42',
+          colors: { primary: '#0D5C63', strap: '#0A2540', accent: '#F4E3C1' }
+        },
+        {
+          id: 'laboni-breeze-thong',
+          name: 'Laboni Breeze Comfort Flip',
+          subtitle: 'Zero-chafe fabric toe post with tropical golden sand footbed.',
+          category: 'women',
+          categoryLabel: "Women's",
+          badge: 'Zero-Chafe Toe',
+          price: 490,
+          comparePrice: 640,
+          specs: {
+            material: 'Natural Rubber + Soft Strap',
+            grip: 'Wet-Tile Anti-Slip',
+            water: '100% Waterproof',
+            weight: '150g Packable'
+          },
+          sizes: ['36', '37', '38', '39', '40'],
+          defaultSize: '38',
+          colors: { primary: '#F4E3C1', strap: '#0D5C63', accent: '#B8331A' }
+        },
+        {
+          id: 'himchari-junior-splash',
+          name: 'Himchari Junior Splash Sandal',
+          subtitle: 'Secure backstrap & bright coastal colors so kids never lose a shoe.',
+          category: 'kids',
+          categoryLabel: "Kids'",
+          badge: 'Kids Safe Grip',
+          price: 450,
+          comparePrice: 580,
+          specs: {
+            material: 'Non-Toxic Flexible EVA',
+            grip: 'All-Direction Grip Sole',
+            water: 'Washable & Float-Safe',
+            weight: '115g Kid-Light'
+          },
+          sizes: ['28', '30', '32', '34', '35'],
+          defaultSize: '32',
+          colors: { primary: '#0D5C63', strap: '#B8331A', accent: '#FFFDF9' }
+        },
+        {
+          id: 'marine-drive-duo-slip',
+          name: 'Marine Drive Resort Slip-On',
+          subtitle: 'Unisex minimalist beach-to-dinner sandal for effortless resort walks.',
+          category: 'kids',
+          categoryLabel: 'Family / Unisex',
+          badge: 'Group Pack Pick',
+          price: 550,
+          comparePrice: 700,
+          specs: {
+            material: 'Matte Grip Elastomer',
+            grip: 'Micro-Channel Traction',
+            water: 'Odor & Salt Proof',
+            weight: '175g Balanced'
+          },
+          sizes: ['37', '39', '41', '42', '43'],
+          defaultSize: '41',
+          colors: { primary: '#243B53', strap: '#F4E3C1', accent: '#B8331A' }
+        }
+      ];
+
+      /* ========================================================================
+         2. APPLICATION STATE (Pre-loaded with 2 popular items so tourists
+            immediately experience Free Delivery & can customize effortlessly)
+         ======================================================================== */
+      const state = {
+        activeFilter: 'all',
+        selectedSizes: {},
+        cart: [
+          { productId: 'kolatoli-wave-runner', size: '42', qty: 1 },
+          { productId: 'sugandha-sunset-slide', size: '38', qty: 1 }
+        ]
+      };
+
+      PRODUCTS.forEach(p => {
+        state.selectedSizes[p.id] = p.defaultSize;
+      });
+
+      /* ========================================================================
+         3. DOM REFERENCES
+         ======================================================================== */
+      const catalogGrid = document.getElementById('product-catalog-grid');
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const cartItemsContainer = document.getElementById('cart-items-container');
+      const tierStatusBanner = document.getElementById('tier-status-banner');
+      const cartPairBadge = document.getElementById('cart-pair-badge');
+      const headerBagCount = document.getElementById('header-bag-count');
+      const mobileBagCount = document.getElementById('mobile-bag-count');
+      const summaryPairCount = document.getElementById('summary-pair-count');
+      const summarySubtotal = document.getElementById('summary-subtotal');
+      const discountRow = document.getElementById('discount-row');
+      const summaryDiscount = document.getElementById('summary-discount');
+      const summaryDelivery = document.getElementById('summary-delivery');
+      const summaryGrandTotal = document.getElementById('summary-grand-total');
+      const orderForm = document.getElementById('instant-order-form');
+      const formErrorBox = document.getElementById('form-error-box');
+      const orderConfirmationBox = document.getElementById('order-confirmation-box');
+      const confirmationDetails = document.getElementById('confirmation-details');
+      const newOrderBtn = document.getElementById('new-order-btn');
+      const liveToast = document.getElementById('live-toast');
+
+      let toastTimer = null;
+
+      function showToast(message) {
+        liveToast.textContent = message;
+        liveToast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          liveToast.classList.remove('show');
+        }, 2800);
+      }
+
+      /* ========================================================================
+         4. CUSTOM COASTAL SANDAL SVG GENERATOR (Zero broken images ever)
+         ======================================================================== */
+      function buildSandalSVG(product) {
+        const { primary, strap, accent } = product.colors;
+        return `
+          <svg width="220" height="125" viewBox="0 0 220 125" role="img" aria-label="${product.name} illustration">
+            <!-- Subtle Beach Wave Shadow -->
+            <ellipse cx="110" cy="108" rx="88" ry="10" fill="#0A2540" opacity="0.12" />
+            <!-- Left Sandal Sole -->
+            <g transform="translate(24, 18) rotate(-8)">
+              <rect x="0" y="14" width="118" height="42" rx="21" fill="${primary}" stroke="#0A2540" stroke-width="2.5" />
+              <rect x="6" y="19" width="106" height="32" rx="16" fill="none" stroke="${accent}" stroke-width="1.5" stroke-dasharray="4 3" />
+              <!-- Dual Ergonomic Straps -->
+              <path d="M28 14 C 42 0, 72 0, 86 14" fill="none" stroke="${strap}" stroke-width="8" stroke-linecap="round" />
+              <path d="M54 14 C 68 1, 94 1, 106 14" fill="none" stroke="${accent}" stroke-width="7" stroke-linecap="round" />
+            </g>
+            <!-- Right Sandal Sole (Offset Pair) -->
+            <g transform="translate(76, 44) rotate(7)">
+              <rect x="0" y="14" width="118" height="42" rx="21" fill="${primary}" stroke="#0A2540" stroke-width="2.5" />
+              <rect x="6" y="19" width="106" height="32" rx="16" fill="none" stroke="${accent}" stroke-width="1.5" stroke-dasharray="4 3" />
+              <path d="M28 14 C 42 0, 72 0, 86 14" fill="none" stroke="${strap}" stroke-width="8" stroke-linecap="round" />
+              <path d="M54 14 C 68 1, 94 1, 106 14" fill="none" stroke="${accent}" stroke-width="7" stroke-linecap="round" />
+            </g>
+          </svg>
+        `;
+      }
+
+      /* ========================================================================
+         5. RENDER PRODUCT CATALOG
+         ======================================================================== */
+      function renderCatalog() {
+        const filtered = state.activeFilter === 'all'
+          ? PRODUCTS
+          : PRODUCTS.filter(p => p.category === state.activeFilter);
+
+        catalogGrid.innerHTML = filtered.map(product => {
+          const currentSize = state.selectedSizes[product.id];
+          const sizeButtonsHtml = product.sizes.map(size => `
+            <button
+              type="button"
+              class="size-btn"
+              data-product-id="${product.id}"
+              data-size="${size}"
+              aria-checked="${size === currentSize ? 'true' : 'false'}"
+              aria-label="Select EU size ${size} for ${product.name}"
+            >${size}</button>
+          `).join('');
+
+          return `
+            <article class="product-card" aria-label="${product.name}">
+              <div class="product-visual">
+                <span class="product-badge">${product.badge}</span>
+                <span class="product-category-tag">${product.categoryLabel}</span>
+                ${buildSandalSVG(product)}
+              </div>
+
+              <div class="product-body">
+                <h3 class="product-title">${product.name}</h3>
+                <p class="product-subtitle">${product.subtitle}</p>
+
+                <div class="spec-grid" aria-label="Verified product specifications">
+                  <div class="spec-item">
+                    <span>Material</span>
+                    <strong>${product.specs.material}</strong>
+                  </div>
+                  <div class="spec-item">
+                    <span>Sole Grip</span>
+                    <strong>${product.specs.grip}</strong>
+                  </div>
+                  <div class="spec-item">
+                    <span>Waterproof</span>
+                    <strong>${product.specs.water}</strong>
+                  </div>
+                  <div class="spec-item">
+                    <span>Weight</span>
+                    <strong>${product.specs.weight}</strong>
+                  </div>
+                </div>
+
+                <div class="size-row">
+                  <span class="size-label">Select EU Size (Doorstep swap included):</span>
+                  <div class="size-options" role="radiogroup" aria-label="EU Sizes for ${product.name}">
+                    ${sizeButtonsHtml}
+                  </div>
+                </div>
+
+                <div class="product-footer">
+                  <div class="price-row">
+                    <div>
+                      <span class="price-current">৳${product.price}</span>
+                      <span class="price-compare">৳${product.comparePrice}</span>
+                    </div>
+                    <span class="price-fixed-tag">Fixed BDT</span>
+                  </div>
+
+                  <div class="card-btn-row">
+                    <button
+                      type="button"
+                      class="btn btn-primary btn-sm add-to-bag-btn"
+                      data-product-id="${product.id}"
+                    >
+                      + Add to Bag
+                    </button>
+                    <a
+                      href="tel:+8801711000000"
+                      class="btn btn-secondary btn-sm"
+                      aria-label="Order ${product.name} by calling +880 1711-000000"
+                    >
+                      📞 Call
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      /* ========================================================================
+         6. CART & REAL-TIME DISCOUNT TIER ENGINE
+         - 1 Pair: Standard + ৳60 Delivery
+         - 2–4 Pairs: FREE Beach/Hotel Delivery (Saves ৳60)
+         - 5+ Pairs: 10% Instant Festival Discount + FREE Delivery
+         ======================================================================== */
+      function calculateTotals() {
+        let totalPairs = 0;
+        let subtotal = 0;
+
+        state.cart.forEach(item => {
+          const product = PRODUCTS.find(p => p.id === item.productId);
+          if (product) {
+            totalPairs += item.qty;
+            subtotal += product.price * item.qty;
+          }
+        });
+
+        let deliveryFee = 0;
+        let discountAmount = 0;
+        let tierMessage = '';
+
+        if (totalPairs === 0) {
+          deliveryFee = 0;
+          tierMessage = 'Your bag is empty. Add sandals above or call +880 1711-000000 to order!';
+        } else if (totalPairs === 1) {
+          deliveryFee = 60;
+          tierMessage = '💡 Tip: Add 1 more pair (2+ pairs) to unlock FREE Beach/Hotel Delivery (Save ৳60)!';
+        } else if (totalPairs >= 2 && totalPairs < 5) {
+          deliveryFee = 0;
+          const neededForGroup = 5 - totalPairs;
+          tierMessage = `🎉 FREE Beach/Hotel Delivery Unlocked! Add ${neededForGroup} more pair${neededForGroup > 1 ? 's' : ''} for an extra 10% Group Discount.`;
+        } else {
+          deliveryFee = 0;
+          discountAmount = Math.round(subtotal * 0.10);
+          tierMessage = '🏆 MAX FESTIVAL DEAL UNLOCKED: 10% Group Discount + FREE Hotel/Beach Delivery!';
+        }
+
+        const grandTotal = Math.max(0, subtotal - discountAmount + deliveryFee);
+
+        return {
+          totalPairs,
+          subtotal,
+          discountAmount,
+          deliveryFee,
+          grandTotal,
+          tierMessage
+        };
+      }
+
+      function renderCart() {
+        const totals = calculateTotals();
+
+        // Update header & mobile badges
+        headerBagCount.textContent = totals.totalPairs;
+        mobileBagCount.textContent = totals.totalPairs;
+        cartPairBadge.textContent = `${totals.totalPairs} Pair${totals.totalPairs === 1 ? '' : 's'}`;
+        tierStatusBanner.textContent = totals.tierMessage;
+
+        if (state.cart.length === 0) {
+          cartItemsContainer.innerHTML = `
+            <div class="cart-empty-state">
+              <p style="margin: 0 0 12px; font-weight: 700;">No sandals in your beach bag yet.</p>
+              <a href="#catalog" class="btn btn-secondary btn-sm">Pick Sandals from Catalog ↑</a>
+            </div>
+          `;
+        } else {
+          cartItemsContainer.innerHTML = `
+            <div class="cart-items-list">
+              ${state.cart.map((item, idx) => {
+                const product = PRODUCTS.find(p => p.id === item.productId);
+                if (!product) return '';
+                const lineTotal = product.price * item.qty;
+                return `
+                  <div class="cart-row">
+                    <div class="cart-item-info">
+                      <h4>${product.name}</h4>
+                      <div class="cart-item-meta">
+                        EU Size: <strong>${item.size}</strong> • ৳${product.price}/pair • Line: <strong>৳${lineTotal}</strong>
+                      </div>
+                    </div>
+                    <div class="qty-controls" role="group" aria-label="Quantity for ${product.name} size ${item.size}">
+                      <button type="button" class="qty-btn" data-action="dec" data-index="${idx}" aria-label="Decrease quantity of ${product.name}">−</button>
+                      <span class="qty-val" aria-live="polite">${item.qty}</span>
+                      <button type="button" class="qty-btn" data-action="inc" data-index="${idx}" aria-label="Increase quantity of ${product.name}">+</button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `;
+        }
+
+        summaryPairCount.textContent = totals.totalPairs;
+        summarySubtotal.textContent = `৳${totals.subtotal}`;
+
+        if (totals.discountAmount > 0) {
+          discountRow.style.display = 'flex';
+          summaryDiscount.textContent = `-৳${totals.discountAmount}`;
+        } else {
+          discountRow.style.display = 'none';
+        }
+
+        if (totals.totalPairs === 0) {
+          summaryDelivery.textContent = '৳0';
+        } else if (totals.deliveryFee === 0) {
+          summaryDelivery.innerHTML = '<strong style="color: var(--success-ink);">FREE (৳0)</strong>';
+        } else {
+          summaryDelivery.textContent = `৳${totals.deliveryFee}`;
+        }
+
+        summaryGrandTotal.textContent = `৳${totals.grandTotal}`;
+      }
+
+      /* ========================================================================
+         7. EVENT LISTENERS (Filters, Size Select, Add to Bag, Cart +/-, Form)
+         ======================================================================== */
+      filterTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          filterTabs.forEach(t => t.setAttribute('aria-pressed', 'false'));
+          tab.setAttribute('aria-pressed', 'true');
+          state.activeFilter = tab.dataset.filter;
+          renderCatalog();
+        });
+      });
+
+      catalogGrid.addEventListener('click', (event) => {
+        const sizeBtn = event.target.closest('.size-btn');
+        if (sizeBtn) {
+          const { productId, size } = sizeBtn.dataset;
+          state.selectedSizes[productId] = size;
+          renderCatalog();
+          return;
+        }
+
+        const addBtn = event.target.closest('.add-to-bag-btn');
+        if (addBtn) {
+          const { productId } = addBtn.dataset;
+          const product = PRODUCTS.find(p => p.id === productId);
+          const chosenSize = state.selectedSizes[productId] || product.defaultSize;
+
+          const existing = state.cart.find(
+            item => item.productId === productId && item.size === chosenSize
+          );
+
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            state.cart.push({ productId, size: chosenSize, qty: 1 });
+          }
+
+          renderCart();
+          showToast(`Added ${product.name} (EU ${chosenSize}) to your beach bag!`);
+        }
+      });
+
+      cartItemsContainer.addEventListener('click', (event) => {
+        const qtyBtn = event.target.closest('.qty-btn');
+        if (!qtyBtn) return;
+
+        const index = Number(qtyBtn.dataset.index);
+        const action = qtyBtn.dataset.action;
+        const item = state.cart[index];
+        if (!item) return;
+
+        if (action === 'inc') {
+          item.qty += 1;
+        } else if (action === 'dec') {
+          item.qty -= 1;
+          if (item.qty <= 0) {
+            state.cart.splice(index, 1);
+          }
+        }
+
+        renderCart();
+      });
+
+      /* ========================================================================
+         8. ZERO-FRICTION ORDER FORM VALIDATION & INSTANT CONFIRMATION
+         ======================================================================== */
+      orderForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        formErrorBox.classList.remove('visible');
+        formErrorBox.textContent = '';
+
+        const totals = calculateTotals();
+        if (totals.totalPairs === 0) {
+          formErrorBox.textContent = 'Please add at least 1 pair of sandals to your bag before confirming.';
+          formErrorBox.classList.add('visible');
+          return;
+        }
+
+        const name = document.getElementById('customer-name').value.trim();
+        const phone = document.getElementById('customer-phone').value.trim();
+        const location = document.getElementById('delivery-location').value.trim();
+        const paymentRadio = orderForm.querySelector('input[name="paymentMethod"]:checked');
+        const paymentMethod = paymentRadio ? paymentRadio.value : 'Cash on Delivery (COD)';
+
+        if (!name || name.length < 2) {
+          formErrorBox.textContent = 'Please enter your name so our rider can ask for you at the hotel/beach.';
+          formErrorBox.classList.add('visible');
+          document.getElementById('customer-name').focus();
+          return;
+        }
+
+        const digitsOnly = phone.replace(/\D/g, '');
+        if (digitsOnly.length < 8) {
+          formErrorBox.textContent = 'Please enter a valid mobile number (at least 8 digits) for rider coordination.';
+          formErrorBox.classList.add('visible');
+          document.getElementById('customer-phone').focus();
+          return;
+        }
+
+        if (!location || location.length < 3) {
+          formErrorBox.textContent = 'Please enter your Cox\'s Bazar hotel name or beach point (e.g., Kolatoli, Sugandha).';
+          formErrorBox.classList.add('visible');
+          document.getElementById('delivery-location').focus();
+          return;
+        }
+
+        const orderId = 'CXB-' + Math.floor(1000 + Math.random() * 9000);
+        const itemSummary = state.cart.map(item => {
+          const p = PRODUCTS.find(prod => prod.id === item.productId);
+          return `${item.qty}× ${p ? p.name : item.productId} (EU ${item.size})`;
+        }).join(', ');
+
+        confirmationDetails.innerHTML = `
+          <strong>Order ID:</strong> ${orderId} • <strong>ETA:</strong> ~45 Mins<br/>
+          <strong>Guest:</strong> ${escapeHtml(name)} (${escapeHtml(phone)})<br/>
+          <strong>Drop Point:</strong> ${escapeHtml(location)}<br/>
+          <strong>Items:</strong> ${escapeHtml(itemSummary)}<br/>
+          <strong>Payable on Arrival:</strong> ৳${totals.grandTotal} via <em>${escapeHtml(paymentMethod)}</em>
+        `;
+
+        orderForm.style.display = 'none';
+        orderConfirmationBox.classList.add('visible');
+        showToast(`Order ${orderId} confirmed! Rider dispatching shortly.`);
+      });
+
+      newOrderBtn.addEventListener('click', () => {
+        orderConfirmationBox.classList.remove('visible');
+        orderForm.reset();
+        orderForm.style.display = 'block';
+      });
+
+      function escapeHtml(str) {
+        const div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+      }
+
+      // Initialize UI on Load
+      renderCatalog();
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
